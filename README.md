@@ -1,69 +1,89 @@
-# 🎓 Sistema de Alunos
+# Student System · Sistema de Alunos
 
-Este é um projeto full-stack desenvolvido como parte do aprendizado em desenvolvimento web moderno. A aplicação consiste em um sistema simples para gerenciamento e listagem de alunos, integrando uma API REST no back--end com uma interface de usuário responsiva no front-end.
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-## 🚀 Tecnologias Utilizadas
+[English](#english) · [Português](#português)
 
-O projeto foi construído utilizando a arquitetura de monorepo, separando as responsabilidades entre front-end e back-end.
+## English
 
-### Front-end (`/frontend`)
-* **[React](https://reactjs.org/)**: Biblioteca JavaScript para construção de interfaces de usuário.
-* **[Material UI (MUI)](https://mui.com/)**: Framework de componentes UI React para um design limpo e responsivo.
-* **MUI DataGrid**: Utilizado para a tabela de listagem de alunos, oferecendo recursos avançados como paginação e busca.
+Full-stack project for managing and listing students: a REST API in Spring Boot and a React front-end, in a single repository.
 
-### Back-end (`/backend`)
-* **[Java](https://www.java.com/)**: Linguagem de programação principal.
-* **[Spring Boot](https://spring.io/projects/spring-boot)**: Framework para facilitar a criação e configuração da API REST.
-* **Maven**: Gerenciador de dependências e build do projeto.
+### Features
 
-## ✨ Funcionalidades
+- Login screen backed by the API.
+- Student list in an interactive table (MUI DataGrid).
+- Live search by name.
+- Pagination.
+- Top bar with logout.
 
-* **Autenticação de Usuário**: Tela de login integrada com a API.
-* **Listagem de Alunos**: Visualização em formato de tabela interativa.
-* **Filtro de Busca**: Pesquisa de alunos pelo nome em tempo real.
-* **Paginação**: Controle da quantidade de registros exibidos por página.
-* **Controle de Sessão**: Barra de navegação superior com opção de logout.
+### Tech stack
 
-## 📂 Estrutura do Projeto
+- Front-end (`/frontend`): React, Material UI (MUI), MUI DataGrid
+- Back-end (`/backend`): Java 21, Spring Boot, Maven
 
 ```text
 sistema-alunos/
-├── backend/       # Código fonte da API Spring Boot
-├── frontend/      # Código fonte da interface React
-└── README.md      # Documentação do projeto
+├── backend/    # Spring Boot API
+├── frontend/   # React app
+└── README.md
 ```
 
-## 🛠️ Como executar o projeto localmente
+### Running
 
-Para rodar esta aplicação na sua máquina, você precisará ter o [Node.js](https://nodejs.org/) (para o React) e o [Java/JDK](https://www.oracle.com/java/technologies/downloads/) (para o Spring Boot) instalados.
+Requirements: Node.js and a JDK.
 
-### 1. Inicializando o Back-end (API)
-
-A API precisa estar rodando para que o front-end consiga buscar e validar os dados.
-
-1. Abra a pasta `backend` na sua IDE de preferência (como o **IntelliJ IDEA**).
-2. Aguarde o Maven baixar as dependências do projeto.
-3. Execute o arquivo principal da aplicação.
-4. O servidor iniciará localmente, geralmente na porta `8080` (`http://localhost:8080`).
-
-> Alternativamente, pelo terminal, você pode navegar até a pasta `backend` e rodar: `./mvnw spring-boot:run`
-
-### 2. Inicializando o Front-end (Web)
-
-Com a API rodando, abra um novo terminal para iniciar a interface do usuário.
-
-1. Navegue até a pasta do front-end:
+1. Back-end (start it first, the front-end depends on it):
+   ```bash
+   cd backend
+   ./mvnw spring-boot:run
+   ```
+   Or open `backend` in IntelliJ IDEA and run the main class. The API runs on `http://localhost:8080`.
+2. Front-end, in another terminal:
    ```bash
    cd frontend
-   ```
-2. Instale as dependências do projeto:
-   ```bash
    npm install
-   ```
-3. Inicie o servidor de desenvolvimento:
-   ```bash
    npm start
    ```
-4. A aplicação será aberta automaticamente no seu navegador no endereço
-   http://localhost:3000.
- 
+   The app opens at `http://localhost:3000`.
+
+## Português
+
+Projeto full-stack para gerenciar e listar alunos: uma API REST em Spring Boot e um front-end em React, no mesmo repositório.
+
+### Funcionalidades
+
+- Tela de login integrada com a API.
+- Lista de alunos em tabela interativa (MUI DataGrid).
+- Busca por nome em tempo real.
+- Paginação.
+- Barra superior com logout.
+
+### Tecnologias
+
+- Front-end (`/frontend`): React, Material UI (MUI), MUI DataGrid
+- Back-end (`/backend`): Java 21, Spring Boot, Maven
+
+```text
+sistema-alunos/
+├── backend/    # API Spring Boot
+├── frontend/   # App React
+└── README.md
+```
+
+### Como rodar
+
+Pré-requisitos: Node.js e um JDK.
+
+1. Back-end (suba primeiro, o front-end depende dele):
+   ```bash
+   cd backend
+   ./mvnw spring-boot:run
+   ```
+   Ou abra a pasta `backend` no IntelliJ IDEA e rode a classe principal. A API sobe em `http://localhost:8080`.
+2. Front-end, em outro terminal:
+   ```bash
+   cd frontend
+   npm install
+   npm start
+   ```
+   O app abre em `http://localhost:3000`.
